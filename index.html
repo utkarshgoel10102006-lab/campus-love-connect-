@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>💖 Campus Love Connect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Floating hearts background -->
+  <div class="hearts"></div>
+
+  <!-- Login / Signup Screen -->
+  <div id="loginScreen" class="screen active fade-in">
+    <h1 class="logo">💘 Campus Love Connect</h1>
+    <p class="subtitle">Where Crushes Become Connections ✨</p>
+    <input type="email" id="email" placeholder="Enter your college email">
+    <input type="password" id="password" placeholder="Enter password">
+    <button onclick="login()">Start 💖</button>
+    <p id="loginStatus"></p>
+  </div>
+
+  <!-- Profile Setup -->
+  <div id="profileScreen" class="screen fade-in">
+    <h2>💎 Create Your Love Profile</h2>
+    <input type="text" id="nickname" placeholder="Your Nickname">
+    <input type="text" id="branch" placeholder="Branch / Year">
+
+    <!-- Gender + Preference -->
+    <select id="gender">
+      <option value="">Select your gender</option>
+      <option value="boy">👦 Boy</option>
+      <option value="girl">👧 Girl</option>
+      <option value="other">🏳️‍🌈 Other</option>
+    </select>
+
+    <select id="lookingFor">
+      <option value="">Looking for...</option>
+      <option value="girl">👧 Girl</option>
+      <option value="boy">👦 Boy</option>
+      <option value="both">💞 Both</option>
+    </select>
+
+    <!-- Profile Photo -->
+    <input type="file" id="profilePhoto" accept="image/*">
+    <button onclick="verifyPhoto()">Verify Photo 📸</button>
+    <p id="photoStatus"></p>
+
+    <textarea id="bio" placeholder="Write a flirty bio... 😉"></textarea>
+    <button id="saveProfileBtn" onclick="saveProfile()" disabled>Save Profile 💌</button>
+  </div>
+
+  <!-- Feed Screen -->
+  <div id="feedScreen" class="screen fade-in">
+    <header>
+      <h2>💖 Crush Feed</h2>
+      <button class="profile-btn" onclick="openProfile()">👤</button>
+    </header>
+    <div id="posts" class="scroll"></div>
+    <div class="postBox">
+      <textarea id="postInput" placeholder="Write a sweet confession... 💓"></textarea>
+      <button onclick="addPost()">Post 💘</button>
+    </div>
+  </div>
+
+  <!-- Chat Screen -->
+  <div id="chatScreen" class="screen fade-in">
+    <header>
+      <h2>💌 Private Chat</h2>
+      <button class="back-btn" onclick="backToFeed()">⬅ Back</button>
+    </header>
+    <div id="chatBox" class="scroll"></div>
+    <div class="chatInput">
+      <input type="text" id="chatMsg" placeholder="Type something romantic... 💕">
+      <button onclick="sendMessage()">Send 💖</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
